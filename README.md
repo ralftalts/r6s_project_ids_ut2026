@@ -1,8 +1,6 @@
 # r6s_project_ids_ut2026
 
-<span style="color:#B3261E;"><strong>Answer:</strong></span>
 
-```markdown
 # Real-Time Round Win Probability in Rainbow Six Siege 
 
 Author: Ralf Talts 
