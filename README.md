@@ -1,7 +1,6 @@
 # Time as the 6th Defender: Real-Time Win Probability in Pro Rainbow Six Siege
 
 Author: Ralf Talts (Group E1)  
-Course: LTAT.02.002 Introduction to Data Science, University of Tartu (Autumn 2026)
 
 ## Motivation and Goal
 Predicting who will win a round in an e-sport often feels like a coin toss. Standard match stats only show who won at the end of a round, ignoring how the clock and the number of players alive change the odds while the round is still going.
